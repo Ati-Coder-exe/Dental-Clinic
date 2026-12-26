@@ -1,0 +1,6 @@
+{
+  "name": "Harborview Dental",
+  "description": "Modern dental clinic website featuring services, doctor profiles, transparent pricing, patient reviews, online appointment booking, dark mode, and appointment reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
